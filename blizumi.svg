@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 650 200" role="img" aria-label="Blizumi">
+<defs>
+ <linearGradient id="honey" x2="0" y2="1"><stop stop-color="#fffdaa"/><stop offset=".22" stop-color="#fff568"/><stop offset=".58" stop-color="#ffbf1c"/><stop offset=".85" stop-color="#ff9226"/><stop offset="1" stop-color="#ffce44"/></linearGradient>
+ <linearGradient id="mint" x2="0" y2="1"><stop stop-color="#feffff"/><stop offset=".35" stop-color="#bcfff7"/><stop offset=".7" stop-color="#3ef9e7"/><stop offset="1" stop-color="#1ed9ff"/></linearGradient>
+ <g id="bli" fill-rule="evenodd">
+  <path d="M31 51 Q31 30 55 30 H89 Q141 30 141 66 Q141 85 124 92 Q148 98 148 122 Q148 163 91 163 H53 Q31 163 31 143Z M73 61V82H87C107 82 107 61 87 61Z M73 106V131H90C114 131 114 106 90 106Z"/>
+  <rect x="154" y="22" width="39" height="141" rx="17"/>
+  <rect x="203" y="66" width="38" height="97" rx="16"/>
+  <rect x="202" y="19" width="40" height="38" rx="14" transform="rotate(-11 222 38)"/>
+ </g>
+ <g id="zumi">
+  <path d="M263 65 H329 Q345 65 345 82 Q345 92 334 101 L302 132 H331 Q347 132 347 147 Q347 163 331 163 H266 Q248 163 248 147 Q248 137 257 128 L291 96 H264 Q249 96 249 81 Q249 65 263 65"/>
+  <path d="M352 81 Q352 64 371 64 Q390 64 390 81 V119 Q390 132 403 132 Q416 132 416 119 V81 Q416 64 435 64 Q454 64 454 81 V124 Q454 165 403 165 Q352 165 352 124Z"/>
+  <path d="M463 105 Q463 62 508 62 Q531 62 541 75 Q552 62 573 62 Q617 62 617 105 V147 Q617 163 599 163 Q581 163 581 147 V108 Q581 95 569 95 Q558 95 558 108 V147 Q558 163 540 163 Q522 163 522 147 V108 Q522 95 510 95 Q499 95 499 108 V147 Q499 163 481 163 Q463 163 463 147Z"/>
+  <rect x="626" y="66" width="38" height="97" rx="16"/>
+  <rect x="625" y="19" width="40" height="38" rx="14" transform="rotate(12 645 38)"/>
+ </g>
+ <g id="all"><use xlink:href="#bli"/><use xlink:href="#zumi"/></g>
+</defs>
+<g transform="translate(6 1) scale(.954 1) skewX(-5)" stroke-linejoin="round" stroke-linecap="round">
+ <use xlink:href="#all" fill="#260d56" stroke="#260d56" stroke-width="23" y="15"/>
+ <use xlink:href="#all" fill="#843bc8" stroke="#a465ee" stroke-width="18" y="6"/>
+ <use xlink:href="#all" fill="#411976" stroke="#421674" stroke-width="13"/>
+ <use xlink:href="#bli" y="7" fill="#ed5d16"/><use xlink:href="#zumi" y="7" fill="#117cde"/>
+ <use xlink:href="#bli" fill="url(#honey)" stroke="#fff4ae" stroke-width="2.2"/>
+ <use xlink:href="#zumi" fill="url(#mint)" stroke="#c8ffff" stroke-width="2.2"/>
+ <path d="M42 54 Q42 41 59 41 H72 M165 48 V40 Q165 32 174 32 M213 38 L217 32 M214 88 Q214 77 222 77 M260 79 L266 75 H282 M365 86 V80 M429 86 V80 M476 99 Q478 82 497 77 M637 85 V79 M637 36 L642 30" stroke="#fff" stroke-width="6" fill="none" opacity=".87"/>
+ <path d="M670 0 Q671 18 689 21 Q671 23 670 42 Q667 23 650 21 Q667 19 670 0" fill="#fffddd"/>
+</g>
+</svg>
